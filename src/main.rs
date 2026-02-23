@@ -372,7 +372,7 @@ fn main() {
                     print!("   Yes");
                 } else {
                     let access = can_access_peer(dev, peer);
-                    print!("   {}", if access { "Yes" } else { "No" });
+                    print!("   {}", if access { "Yes" } else { " No" });
                 }
             }
             println!();
