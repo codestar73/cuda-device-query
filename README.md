@@ -2,9 +2,13 @@
 
 Rust port of [`deviceQuery.cpp`](https://github.com/NVIDIA/cuda-samples/blob/master/Samples/1_Utilities/deviceQuery/deviceQuery.cpp) written in Rust with [`cudarc`](https://github.com/chelsea0x3b/cudarc).
 
+## Requisites
+
+rustc 1.88.0 or later.
+
 ## Install
 
-Install on either a Windows or Linux machine with at least a CUDA device via `cargo` as:
+Install on either a Windows or Linux machine with CUDA via `cargo` as:
 
 ```bash
 cargo install cuda-device-query
